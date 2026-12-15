@@ -1,0 +1,399 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>PlaneLot | Handmade With Love</title>
+
+  <meta name="description" content="Discover handmade fashion by Sbahle PlaneLot. Handmade jeans, dresses, tracksuits and more, sewn to fit you.">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <header class="header">
+    <a href="#" class="logo">PLANE<span>LOT</span></a>
+
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation">
+      ☰
+    </button>
+
+    <nav class="navigation" id="navigation">
+      <a href="#home">Home</a>
+      <a href="#categories">Collections</a>
+      <a href="#featured">Featured</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a class="header-button" href="https://wa.me/27639846588" target="_blank">
+      Contact Us
+    </a>
+  </header>
+
+
+  <!-- Hero Section -->
+  <main>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">DESIGNED AND HANDMADE BY PLANELOT</p>
+
+        <h1>Wear Something Made Just For You.</h1>
+
+        <p>
+          Handmade jeans, dresses, tracksuits and more —
+          sewn by PlaneLot in Vryheid.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#categories" class="button button-dark">
+            Shop Collection
+          </a>
+
+          <a href="https://wa.me/27639846588?text=Hi%20PlaneLot%2C%20I%20would%20like%20to%20see%20your%20collection."
+             target="_blank" class="button button-outline">
+            Ask Price on WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+  <img
+    src="images/planelot-hero.JPG"
+    alt="PlaneLot handmade fashion collection">
+</div>
+    </section>
+
+
+    <!-- Shop Categories -->
+    <section class="section categories-section" id="categories">
+
+      <div class="section-heading">
+        <p class="eyebrow">EXPLORE PLANELOT</p>
+        <h2>Shop By Category</h2>
+        <p>Find a style that speaks to you.</p>
+      </div>
+
+      <div class="category-grid">
+
+        <a href="#shop" class="category-card" data-category="Jeans">
+          <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=700&q=85" alt="Jeans">
+          <h3>Jeans</h3>
+        </a>
+
+        <a href="#shop" class="category-card" data-category="Dresses">
+  <img src="images/dresses/1.JPG" alt="Handmade Dresses">
+  <h3>Dresses</h3>
+</a>
+
+        <a href="#shop" class="category-card" data-category="Tracksuits">
+  <img src="images/tracksuits/1.jpg" alt="Tracksuits">
+  <h3>Tracksuits</h3>
+</a>
+
+       <a href="#shop" class="category-card" data-category="T-Shirts">
+  <img src="images/tshirts/1.JPEG" alt="T-Shirts">
+  <h3>T-Shirts</h3>
+</a>
+
+
+        <a href="#shop" class="category-card" data-category="Suits and Formal Sets">
+  <img src="images/formal-sets/1.JPEG" alt="Suits and Formal Sets">
+  <h3>Suits and Formal Sets</h3>
+</a>
+
+      </div>
+    </section>
+
+
+    <!-- Product Collection -->
+    <section class="section shop-section" id="shop">
+
+      <div class="section-heading">
+        <p class="eyebrow">THE PLANELOT COLLECTION</p>
+        <h2>Find Your Next Favourite</h2>
+        <p>Every piece is handmade with attention to detail.</p>
+      </div>
+
+      <div class="shop-controls">
+
+        <input
+          type="search"
+          id="product-search"
+          placeholder="Search for an outfit..."
+          aria-label="Search products">
+
+        <select id="category-filter" aria-label="Filter by category">
+          <option value="all">All Categories</option>
+          <option value="Jeans">Jeans</option>
+          <option value="Dresses">Dresses</option>
+          <option value="Tracksuits">Tracksuits</option>
+          <option value="T-Shirts">T-Shirts</option>
+          <option value="Suits and Formal Sets">Suits and Formal Sets</option>
+        </select>
+
+        <select id="size-filter" aria-label="Filter by size">
+          <option value="all">All Sizes</option>
+          <option value="S">Small (S)</option>
+          <option value="M">Medium (M)</option>
+          <option value="L">Large (L)</option>
+          <option value="XL">XL</option>
+          <option value="XXL">XXL</option>
+          <option value="Custom Made">Custom Made</option>
+        </select>
+
+      </div>
+
+      <div class="product-grid" id="product-grid">
+        <!-- Products will be added using JavaScript. -->
+      </div>
+
+      <p class="price-note">
+        Price varies — each piece is handmade to your size and fabric choice.
+      </p>
+
+    </section>
+
+
+    <!-- Custom Order -->
+    <section class="custom-order">
+      <div>
+        <p class="eyebrow">YOUR STYLE, YOUR WAY</p>
+        <h2>Have Something Different in Mind?</h2>
+        <p>
+          Send us your design or inspiration on WhatsApp.
+          We'll help bring your idea to life.
+        </p>
+      </div>
+
+      <a
+        href="https://wa.me/27639846588?text=Hi%20PlaneLot%2C%20I%20have%20a%20custom%20design%20I%20would%20like%20you%20to%20make."
+        target="_blank"
+        class="button button-light">
+        Request a Custom Order
+      </a>
+    </section>
+
+
+    <!-- About -->
+    <section class="section about-section" id="about">
+
+      <div class="about-image">
+  <img
+    src="images/planelot-about.JPG"
+    alt="PlaneLot handmade fashion">
+</div>
+
+      <div class="about-content">
+        <p class="eyebrow">THE STORY BEHIND THE BRAND</p>
+
+        <h2>Made With Love. Sewn To Fit You.</h2>
+
+        <p>
+          PlaneLot is a handmade fashion brand created by
+          Sbahle PlaneLot in Vryheid, new Lakeside.
+        </p>
+
+        <p>
+          Every piece is handmade with care. No factory.
+          No mass production. Just quality sewing made to
+          fit your body and your personal style.
+        </p>
+
+        <a href="#contact" class="text-link">Get In Touch →</a>
+      </div>
+
+    </section>
+
+
+    <!-- How To Order -->
+    <section class="section order-section">
+
+      <div class="section-heading">
+        <p class="eyebrow">SIMPLE AND PERSONAL</p>
+        <h2>How To Order</h2>
+        <p>Getting your handmade outfit is easy.</p>
+      </div>
+
+      <div class="steps-grid">
+
+        <div class="step">
+          <span>01</span>
+          <h3>Choose Your Piece</h3>
+          <p>Explore the collection and choose an outfit you love.</p>
+        </div>
+
+        <div class="step">
+          <span>02</span>
+          <h3>Contact PlaneLot</h3>
+          <p>Send your preferred size and design through WhatsApp.</p>
+        </div>
+
+        <div class="step">
+          <span>03</span>
+          <h3>Made For You</h3>
+          <p>Your outfit is sewn with care. Arrange collection or delivery.</p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Customer Reviews -->
+    <section class="section reviews-section">
+
+      <div class="section-heading">
+        <p class="eyebrow">LOVE FROM OUR CUSTOMERS</p>
+        <h2>Customer Reviews</h2>
+        <p>What customers say about PlaneLot.</p>
+      </div>
+
+      <div class="reviews-grid">
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Beautiful work and attention to detail."</p>
+          <h3>Customer Review</h3>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"I love that my outfit was made to fit me."</p>
+          <h3>Customer Review</h3>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"The design and quality are amazing."</p>
+          <h3>Customer Review</h3>
+        </div>
+
+      </div>
+
+      <p class="review-note">
+    
+      </p>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+
+      <div class="section-heading">
+        <p class="eyebrow">LET'S CREATE SOMETHING</p>
+        <h2>Get In Touch</h2>
+        <p>Have a question or want to place an order? Contact us.</p>
+      </div>
+
+      <div class="contact-details">
+
+        <div>
+          <h3>WhatsApp</h3>
+          <a href="https://wa.me/27639846588" target="_blank">
+            +27 63 984 6588
+          </a>
+        </div>
+
+        <div>
+          <h3>Email</h3>
+          <a href="mailto:sbahleplanelot20@gmail.com">
+            sbahleplanelot20@gmail.com
+          </a>
+        </div>
+
+        <div>
+          <h3>Location</h3>
+          <p>New Lakeside 5484</p>
+        </div>
+
+      </div>
+
+      <a
+        href="https://wa.me/27639846588?text=Hi%20PlaneLot%2C%20I%20would%20like%20to%20make%20an%20enquiry."
+        target="_blank"
+        class="button button-dark">
+        Chat With Us
+      </a>
+
+    </section>
+
+  </main>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+
+    <a href="#home" class="logo">PLANE<span>LOT</span></a>
+
+    <p>Handmade With Love. Sewn To Fit You.</p>
+
+    <p>© <span id="current-year"></span> PlaneLot. All rights reserved.</p>
+
+  </footer>
+
+
+  <!-- Product Details Modal -->
+  <div class="product-modal" id="product-modal" aria-hidden="true">
+
+    <div class="modal-content">
+
+      <button class="modal-close" id="modal-close" aria-label="Close">
+        &times;
+      </button>
+
+      <div class="modal-gallery">
+        <button id="previous-image" aria-label="Previous image">❮</button>
+
+        <img id="modal-image" src="" alt="Selected product">
+
+        <button id="next-image" aria-label="Next image">❯</button>
+      </div>
+
+      <div class="modal-thumbnails" id="modal-thumbnails">
+        <!-- Product thumbnails will be added using JavaScript. -->
+      </div>
+
+      <div class="modal-info">
+
+        <p class="eyebrow">HANDMADE BY PLANELOT</p>
+
+        <h2 id="modal-product-name">Product Name</h2>
+
+        <p id="modal-product-description"></p>
+
+        <label for="product-size">Choose your size</label>
+
+        <select id="product-size">
+          <option value="S">Small (S)</option>
+          <option value="M">Medium (M)</option>
+          <option value="L">Large (L)</option>
+          <option value="XL">XL</option>
+          <option value="XXL">XXL</option>
+          <option value="Custom Made">Custom Made</option>
+        </select>
+
+        <p class="price-note">
+          Price varies depending on size, fabric and design.
+        </p>
+
+        <a id="modal-whatsapp" href="#" target="_blank" class="button button-dark">
+          Ask Price on WhatsApp
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
