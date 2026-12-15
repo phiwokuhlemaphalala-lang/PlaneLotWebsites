@@ -142,12 +142,13 @@ const productNames = {
     "Oversized T-Shirt",
     "Relaxed Fit Tee",
     "Custom Design T-Shirt",
-    "Everyday Basic Tee",
+    "Signature PlaneLot Tee",
     "Statement T-Shirt",
     "Premium Cotton Tee",
     "Streetwear T-Shirt",
-    "Signature PlaneLot Tee",
+    "Everyday Basic Tee",
     "Custom Fit T-Shirt"
+    
   ],
 
 
