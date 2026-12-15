@@ -37,7 +37,7 @@ const imageCollections = {
   "images/dresses/4.jpg",
   "images/dresses/5.jpg",
   "images/dresses/6.jpg",
-  "images/dresses/7.JPG",
+  "images/dresses/7.jpg",
   "images/dresses/8.jpeg",
   "images/dresses/9.jpeg",
   "images/dresses/10.jpeg"
@@ -45,16 +45,16 @@ const imageCollections = {
 
 
   "Tracksuits": [
-   "images/tracksuits/1.JPG",
-   "images/tracksuits/2.JPG",
-   "images/tracksuits/3.JPG",
-   "images/tracksuits/4.JPG",
-   "images/tracksuits/5.JPG",
-   "images/tracksuits/6.JPG",
-   "images/tracksuits/7.JPG",
-   "images/tracksuits/8.JPG",
-   "images/tracksuits/9.JPEG",
-   "images/tracksuits/10.JPG"
+   "images/tracksuits/1.jpg",
+   "images/tracksuits/2.jpg",
+   "images/tracksuits/3.jpg",
+   "images/tracksuits/4.jpg",
+   "images/tracksuits/5.jpg",
+   "images/tracksuits/6.jpg",
+   "images/tracksuits/7.jpg",
+   "images/tracksuits/8.jpg",
+   "images/tracksuits/9.jpeg",
+   "images/tracksuits/10.jpg"
   ],
 
   "T-Shirts": [
@@ -72,16 +72,16 @@ const imageCollections = {
 
 
   "Suits and Formal Sets": [
-    "images/formal-sets/1.JPEG",
-    "images/formal-sets/2.JPEG",
-    "images/formal-sets/3.JPEG",
-    "images/formal-sets/4.JPEG",
-    "images/formal-sets/5.JPG",
-    "images/formal-sets/6.JPG",
-    "images/formal-sets/7.JPG",
-    "images/formal-sets/8.JPG",
-    "images/formal-sets/9.JPG",
-    "images/formal-sets/10.JPEG"
+    "images/formal-sets/1.jpeg",
+    "images/formal-sets/2.jpeg",
+    "images/formal-sets/3.jpeg",
+    "images/formal-sets/4.jpeg",
+    "images/formal-sets/5.jpg",
+    "images/formal-sets/6.jpg",
+    "images/formal-sets/7.jpg",
+    "images/formal-sets/8.jpg",
+    "images/formal-sets/9.jpg",
+    "images/formal-sets/10.jpeg"
   ]
 };
 
