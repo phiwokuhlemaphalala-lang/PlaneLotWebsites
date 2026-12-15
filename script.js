@@ -58,16 +58,16 @@ const imageCollections = {
   ],
 
   "T-Shirts": [
-  "images/tshirts/1.JPEG",
-  "images/tshirts/2.JPEG",
-  "images/tshirts/3.JPEG",
-  "images/tshirts/4.JPEG",
-  "images/tshirts/5.JPEG",
-  "images/tshirts/6.JPEG",
-  "images/tshirts/7.JPG",
-  "images/tshirts/8.JPG",
-  "images/tshirts/9.JPEG",
-  "images/tshirts/1O.JPG"
+  "images/tshirts/1.jpeg",
+  "images/tshirts/2.jpeg",
+  "images/tshirts/3.jpeg",
+  "images/tshirts/4.jpeg",
+  "images/tshirts/5.jpeg",
+  "images/tshirts/6.jpeg",
+  "images/tshirts/7.jpg",
+  "images/tshirts/8.jpg",
+  "images/tshirts/9.jpeg",
+  "images/tshirts/1O.jpg"
   ],
 
 
