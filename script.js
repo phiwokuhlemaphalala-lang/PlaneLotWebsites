@@ -31,16 +31,16 @@ const imageCollections = {
   ],
 
   "Dresses": [
-  "images/dresses/1.JPG",
-  "images/dresses/2.JPG",
-  "images/dresses/3.JPG",
-  "images/dresses/4.JPG",
-  "images/dresses/5.JPG",
-  "images/dresses/6.JPG",
+  "images/dresses/1.jpg",
+  "images/dresses/2.jpg",
+  "images/dresses/3.jpg",
+  "images/dresses/4.jpg",
+  "images/dresses/5.jpg",
+  "images/dresses/6.jpg",
   "images/dresses/7.JPG",
-  "images/dresses/8.JPEG",
-  "images/dresses/9.JPEG",
-  "images/dresses/10.JPEG"
+  "images/dresses/8.jpeg",
+  "images/dresses/9.jpeg",
+  "images/dresses/10.jpeg"
 ],
 
 
